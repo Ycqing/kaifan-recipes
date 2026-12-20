@@ -1,0 +1,3712 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "locales": [
+    "zh-CN",
+    "en"
+  ],
+  "foods": {
+    "rice": [
+      "熟米饭",
+      "Cooked rice",
+      "剩饭",
+      "隔夜饭"
+    ],
+    "egg": [
+      "鸡蛋",
+      "Egg",
+      "蛋"
+    ],
+    "oil": [
+      "食用油",
+      "Cooking oil",
+      "油"
+    ],
+    "salt": [
+      "盐",
+      "Salt"
+    ],
+    "onion": [
+      "小葱",
+      "Scallion",
+      "葱",
+      "spring onion"
+    ],
+    "tomato": [
+      "番茄",
+      "Tomato",
+      "西红柿"
+    ],
+    "sugar": [
+      "糖",
+      "Sugar"
+    ],
+    "bok": [
+      "上海青",
+      "Baby bok choy",
+      "小油菜",
+      "青菜"
+    ],
+    "garlic": [
+      "蒜",
+      "Garlic",
+      "大蒜"
+    ],
+    "noodle": [
+      "干小麦面条",
+      "Dried wheat noodles",
+      "挂面"
+    ],
+    "soy": [
+      "生抽",
+      "Light soy sauce",
+      "酱油",
+      "soy sauce"
+    ],
+    "dark": [
+      "老抽",
+      "Dark soy sauce"
+    ],
+    "chicken": [
+      "鸡肉（鸡胸）",
+      "Chicken breast",
+      "鸡肉",
+      "鸡胸肉"
+    ],
+    "broccoli": [
+      "西兰花",
+      "Broccoli"
+    ],
+    "chili": [
+      "干辣椒",
+      "Dried chili",
+      "辣椒"
+    ],
+    "sweet": [
+      "红薯",
+      "Sweet potato",
+      "地瓜"
+    ],
+    "grain": [
+      "大米",
+      "Uncooked rice"
+    ],
+    "flour": [
+      "面粉",
+      "Flour"
+    ],
+    "vinegar": [
+      "醋",
+      "Vinegar"
+    ],
+    "ginger": [
+      "姜",
+      "Ginger"
+    ],
+    "bulb": [
+      "洋葱",
+      "Onion"
+    ],
+    "pepper": [
+      "花椒",
+      "Sichuan pepper"
+    ],
+    "anise": [
+      "八角",
+      "Star anise"
+    ],
+    "potato": [
+      "土豆",
+      "Potato",
+      "马铃薯"
+    ],
+    "green": [
+      "青椒",
+      "Green bell pepper"
+    ],
+    "cucumber": [
+      "黄瓜",
+      "Cucumber"
+    ],
+    "mushroom": [
+      "香菇",
+      "Shiitake"
+    ],
+    "carrot": [
+      "胡萝卜",
+      "Carrot"
+    ],
+    "cabbage": [
+      "白菜",
+      "Napa cabbage"
+    ],
+    "spinach": [
+      "菠菜",
+      "Spinach"
+    ],
+    "lettuce": [
+      "生菜",
+      "Lettuce"
+    ],
+    "celery": [
+      "芹菜",
+      "Celery"
+    ],
+    "aubergine": [
+      "茄子",
+      "Eggplant"
+    ],
+    "pumpkin": [
+      "南瓜",
+      "Pumpkin"
+    ],
+    "lotus": [
+      "莲藕",
+      "Lotus root"
+    ],
+    "radish": [
+      "白萝卜",
+      "Daikon"
+    ],
+    "bean": [
+      "四季豆",
+      "Green beans"
+    ],
+    "corn": [
+      "玉米",
+      "Corn"
+    ],
+    "chive": [
+      "韭菜",
+      "Garlic chives"
+    ],
+    "pork": [
+      "猪肉",
+      "Pork",
+      "猪里脊"
+    ],
+    "beef": [
+      "牛肉",
+      "Beef"
+    ],
+    "lamb": [
+      "羊肉",
+      "Lamb"
+    ],
+    "thigh": [
+      "鸡腿肉",
+      "Chicken thigh",
+      "鸡肉"
+    ],
+    "duck": [
+      "鸭肉",
+      "Duck"
+    ],
+    "goose": [
+      "鹅肉",
+      "Goose"
+    ],
+    "ribs": [
+      "排骨",
+      "Pork ribs"
+    ],
+    "belly": [
+      "五花肉",
+      "Pork belly"
+    ],
+    "mince": [
+      "猪肉馅",
+      "Ground pork"
+    ],
+    "wings": [
+      "鸡翅",
+      "Chicken wings"
+    ],
+    "shrimp": [
+      "虾仁",
+      "Peeled shrimp",
+      "虾",
+      "prawn"
+    ],
+    "fish": [
+      "鱼片",
+      "Fish fillet",
+      "鱼肉"
+    ],
+    "squid": [
+      "鱿鱼",
+      "Squid"
+    ],
+    "prawn": [
+      "鲜虾",
+      "Whole prawns"
+    ],
+    "crab": [
+      "螃蟹",
+      "Crab"
+    ],
+    "scallop": [
+      "扇贝",
+      "Scallops"
+    ],
+    "clam": [
+      "花蛤",
+      "Clams"
+    ],
+    "salmon": [
+      "三文鱼",
+      "Salmon"
+    ],
+    "bass": [
+      "鲈鱼",
+      "Sea bass"
+    ],
+    "dumpling": [
+      "水饺",
+      "Dumplings",
+      "饺子"
+    ],
+    "wonton": [
+      "馄饨",
+      "Wontons",
+      "云吞"
+    ],
+    "bao": [
+      "大包子",
+      "Steamed buns",
+      "包子"
+    ],
+    "millet": [
+      "小米",
+      "Millet"
+    ],
+    "mantou": [
+      "馒头",
+      "Mantou"
+    ],
+    "pancake": [
+      "手抓饼",
+      "Scallion pancake"
+    ],
+    "pasta": [
+      "意面",
+      "Pasta"
+    ],
+    "bread": [
+      "面包",
+      "Bread"
+    ],
+    "tangyuan": [
+      "汤圆",
+      "Glutinous rice balls"
+    ],
+    "oats": [
+      "燕麦",
+      "Oats"
+    ],
+    "vermicelli": [
+      "粉丝",
+      "Glass noodles"
+    ],
+    "instant": [
+      "方便面",
+      "Instant noodles",
+      "泡面"
+    ],
+    "ham": [
+      "火腿肠",
+      "Ham sausage"
+    ],
+    "pickle": [
+      "榨菜",
+      "Pickled mustard"
+    ],
+    "salty": [
+      "咸菜",
+      "Pickled vegetables"
+    ],
+    "lunch": [
+      "午餐肉",
+      "Luncheon meat"
+    ],
+    "seaweed": [
+      "即食紫菜",
+      "Roasted seaweed"
+    ],
+    "canned": [
+      "罐头鱼",
+      "Canned fish"
+    ],
+    "kimchi": [
+      "泡菜",
+      "Kimchi"
+    ],
+    "tofu": [
+      "老豆腐",
+      "Firm tofu",
+      "豆腐"
+    ],
+    "silken": [
+      "嫩豆腐",
+      "Soft tofu"
+    ],
+    "milk": [
+      "牛奶",
+      "Milk"
+    ],
+    "yogurt": [
+      "酸奶",
+      "Yogurt"
+    ],
+    "cheese": [
+      "芝士",
+      "Cheese"
+    ],
+    "beancurd": [
+      "豆皮",
+      "Tofu skin"
+    ],
+    "black": [
+      "黑胡椒",
+      "Black pepper"
+    ],
+    "scallion": [
+      "大葱",
+      "Large scallion"
+    ],
+    "sesame": [
+      "香油",
+      "Sesame oil"
+    ],
+    "oyster": [
+      "蚝油",
+      "Oyster sauce"
+    ],
+    "wine": [
+      "料酒",
+      "Cooking wine"
+    ],
+    "starch": [
+      "淀粉",
+      "Starch"
+    ],
+    "paste": [
+      "豆瓣酱",
+      "Chili bean paste"
+    ],
+    "beanpaste": [
+      "黄豆酱",
+      "Soybean paste"
+    ],
+    "pepperwhite": [
+      "白胡椒",
+      "White pepper"
+    ],
+    "cumin": [
+      "孜然",
+      "Cumin"
+    ],
+    "cinnamon": [
+      "桂皮",
+      "Cassia"
+    ],
+    "bay": [
+      "香叶",
+      "Bay leaf"
+    ],
+    "ketchup": [
+      "番茄酱",
+      "Ketchup"
+    ],
+    "butter": [
+      "黄油",
+      "Butter"
+    ],
+    "cilantro": [
+      "香菜",
+      "Cilantro"
+    ]
+  },
+  "units": {
+    "g": [
+      "克",
+      "g"
+    ],
+    "ml": [
+      "毫升",
+      "ml"
+    ],
+    "pc": [
+      "个",
+      "pcs"
+    ],
+    "pack": [
+      "包",
+      "pack(s)"
+    ],
+    "piece": [
+      "只",
+      "pieces"
+    ],
+    "bun": [
+      "个",
+      "buns"
+    ]
+  },
+  "sources": {
+    "riceSafety": "https://www.food.gov.uk/print/pdf/node/4286#page=2",
+    "eggSafety": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+    "temp": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+  },
+  "recipes": [
+    {
+      "id": "egg-rice",
+      "name": [
+        "蛋炒饭",
+        "Egg fried rice"
+      ],
+      "aliases": [
+        "鸡蛋炒饭",
+        "黄金炒饭",
+        "danchaofan",
+        "dcf"
+      ],
+      "diet": "egg",
+      "staple": "rice",
+      "taste": "mild",
+      "mins": 10,
+      "tags": [
+        "中餐 · 炒饭",
+        "Chinese · Rice"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "rice",
+          "qty": 300,
+          "unit": "g",
+          "optional": false,
+          "max": 300,
+          "role": "main"
+        },
+        {
+          "food": "egg",
+          "qty": 2,
+          "unit": "pc",
+          "optional": false,
+          "max": 2,
+          "role": "main"
+        },
+        {
+          "food": "oil",
+          "qty": 12,
+          "unit": "ml",
+          "optional": false,
+          "max": 15,
+          "role": "seasoning"
+        },
+        {
+          "food": "salt",
+          "qty": 1,
+          "unit": "g",
+          "optional": false,
+          "max": 2,
+          "role": "seasoning"
+        },
+        {
+          "food": "onion",
+          "qty": 8,
+          "unit": "g",
+          "optional": true,
+          "max": 8,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "选粒粒分明的熟饭，用筷子拨散。鸡蛋打匀，葱切碎。用剩饭时，须在煮后尽快冷却（宜在 1 小时内），冷藏不超过 24 小时，只复热一次。保存情况不明就换新饭。",
+        "Loosen cooked rice, beat eggs and chop any scallion. For leftovers, cool rapidly, ideally within an hour, refrigerate for at most 24 hours and reheat once. Use fresh rice if unsure."
+      ],
+      "steps": [
+        {
+          "id": "egg-rice-1",
+          "name": [
+            "温锅加油",
+            "Warm the oil"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 25,
+          "action": [
+            "炒锅稍热就放油，转动锅身让锅底均匀挂油。",
+            "Warm a wok, add oil and swirl to coat the base."
+          ],
+          "cue": [
+            "油能轻快流动，不冒烟。",
+            "Oil flows easily without smoking."
+          ]
+        },
+        {
+          "id": "egg-rice-2",
+          "name": [
+            "先炒鸡蛋",
+            "Scramble the eggs"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 60,
+          "action": [
+            "沿锅边倒入蛋液，边缘凝固后用锅铲往中间推，铲成小块。",
+            "Pour in the eggs. Fold set edges inward and break into small curds."
+          ],
+          "cue": [
+            "蛋块凝固，没有流动的蛋液。",
+            "Eggs are set with no liquid remaining."
+          ]
+        },
+        {
+          "id": "egg-rice-3",
+          "name": [
+            "拨散米饭",
+            "Toss the rice"
+          ],
+          "heat": [
+            "中大火",
+            "Medium-high"
+          ],
+          "sec": 180,
+          "action": [
+            "倒入米饭，用锅铲背轻压饭团，持续从底部翻起。粘锅时调低火力。",
+            "Add rice. Gently press out clumps and turn from the bottom. Lower heat if it sticks."
+          ],
+          "cue": [
+            "饭粒分开、整体热透冒汽。剩饭复热中心达 74°C。",
+            "Grains separate and steam throughout. Reheat leftover rice to 74°C."
+          ]
+        },
+        {
+          "id": "egg-rice-4",
+          "name": [
+            "调味出锅",
+            "Season and serve"
+          ],
+          "heat": [
+            "小火",
+            "Low"
+          ],
+          "sec": 20,
+          "action": [
+            "先撒少量盐，翻匀后尝味再补。喜欢葱香就加葱花，关火盛出。",
+            "Start with a little salt, toss and taste. Add scallion if using. Turn off the heat and serve."
+          ],
+          "cue": [
+            "咸淡合适，已关火。",
+            "Seasoned to taste, heat off."
+          ]
+        }
+      ],
+      "source": "https://www.bbcgoodfood.com/recipes/egg-fried-rice",
+      "safety": [
+        "riceSafety",
+        "eggSafety",
+        "temp"
+      ],
+      "video": "https://www.youtube.com/watch?v=tn0YTv4S9vI",
+      "seasoningPrep": [
+        "把油和盐分开放。盐先用下限，起锅前尝味补足。葱花可省。",
+        "Measure oil and salt separately. Start with less salt and adjust before serving. Scallion is optional."
+      ],
+      "image": 0,
+      "revision": 1
+    },
+    {
+      "id": "egg-tomato",
+      "name": [
+        "番茄炒蛋",
+        "Tomato & eggs"
+      ],
+      "aliases": [
+        "西红柿炒鸡蛋",
+        "番茄炒鸡蛋",
+        "fanqiechaodan",
+        "fqcd"
+      ],
+      "diet": "egg",
+      "staple": "side",
+      "taste": "mild",
+      "mins": 12,
+      "tags": [
+        "中餐 · 家常菜",
+        "Chinese · Stir-fry"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "tomato",
+          "qty": 320,
+          "unit": "g",
+          "optional": false,
+          "max": 320,
+          "role": "main"
+        },
+        {
+          "food": "egg",
+          "qty": 2,
+          "unit": "pc",
+          "optional": false,
+          "max": 2,
+          "role": "main"
+        },
+        {
+          "food": "oil",
+          "qty": 15,
+          "unit": "ml",
+          "optional": false,
+          "max": 15,
+          "role": "seasoning"
+        },
+        {
+          "food": "salt",
+          "qty": 1,
+          "unit": "g",
+          "optional": false,
+          "max": 2,
+          "role": "seasoning"
+        },
+        {
+          "food": "sugar",
+          "qty": 2,
+          "unit": "g",
+          "optional": true,
+          "max": 4,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "选熟透有弹性的番茄，洗净去蒂切小块。鸡蛋打散，备一个干净盘子。",
+        "Wash ripe, firm tomatoes, remove cores and cut into wedges. Beat eggs and set out a clean plate."
+      ],
+      "steps": [
+        {
+          "id": "egg-tomato-1",
+          "name": [
+            "炒熟鸡蛋",
+            "Scramble the eggs"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 60,
+          "action": [
+            "锅中加入约三分之二的油，温热时倒蛋液，推成块后盛出。",
+            "Warm two thirds of the oil, fold in the eggs and transfer curds to the plate."
+          ],
+          "cue": [
+            "鸡蛋凝固，无流动蛋液。",
+            "Eggs are set with no liquid remaining."
+          ]
+        },
+        {
+          "id": "egg-tomato-2",
+          "name": [
+            "炒出番茄汁",
+            "Soften tomatoes"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 180,
+          "action": [
+            "加入余油和番茄，放少量盐，轻压几块帮助出汁。太干可加一勺水。",
+            "Add remaining oil, tomatoes and a little salt. Crush a few wedges. Add a spoonful of water if dry."
+          ],
+          "cue": [
+            "番茄变软，锅底有浓汁。",
+            "Tomatoes soften into a chunky sauce."
+          ]
+        },
+        {
+          "id": "egg-tomato-3",
+          "name": [
+            "回锅裹汁",
+            "Fold together"
+          ],
+          "heat": [
+            "小火",
+            "Low"
+          ],
+          "sec": 40,
+          "action": [
+            "鸡蛋回锅裹汁，偏酸可少量加糖。尝味后关火。",
+            "Return eggs, coat with sauce and add sugar if too tart. Taste and turn off heat."
+          ],
+          "cue": [
+            "蛋块热透并裹上番茄汁。",
+            "Curds are hot and coated in sauce."
+          ]
+        }
+      ],
+      "source": "https://thewoksoflife.com/stir-fried-tomato-and-egg/",
+      "safety": [
+        "eggSafety"
+      ],
+      "video": "https://www.bilibili.com/video/BV1Py4y1S7EF/",
+      "seasoningPrep": [
+        "油分两份，约三分之二炒蛋，余下炒番茄。糖只用来调酸味。",
+        "Use about two thirds of the oil for eggs and the rest for tomatoes. Sugar balances acidity."
+      ],
+      "image": 1,
+      "revision": 1
+    },
+    {
+      "id": "garlic-bok",
+      "name": [
+        "蒜蓉上海青",
+        "Garlic bok choy"
+      ],
+      "aliases": [
+        "蒜蓉青菜",
+        "炒油菜",
+        "suanrongshanghaiqing",
+        "蒜蓉上海青"
+      ],
+      "diet": "plant",
+      "staple": "side",
+      "taste": "mild",
+      "mins": 10,
+      "tags": [
+        "中餐 · 素菜",
+        "Chinese · Greens"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "bok",
+          "qty": 350,
+          "unit": "g",
+          "optional": false,
+          "max": 350,
+          "role": "main"
+        },
+        {
+          "food": "garlic",
+          "qty": 8,
+          "unit": "g",
+          "optional": false,
+          "max": 12,
+          "role": "seasoning"
+        },
+        {
+          "food": "oil",
+          "qty": 12,
+          "unit": "ml",
+          "optional": false,
+          "max": 12,
+          "role": "seasoning"
+        },
+        {
+          "food": "salt",
+          "qty": 1,
+          "unit": "g",
+          "optional": false,
+          "max": 2,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "选菜梗挺实的上海青。掰开逐片洗净，沥干，梗叶分开放。切碎蒜瓣。",
+        "Choose crisp stalks. Separate, wash and drain well. Keep stems and leaves apart. Mince garlic."
+      ],
+      "steps": [
+        {
+          "id": "garlic-bok-1",
+          "name": [
+            "煸香蒜末",
+            "Soften garlic"
+          ],
+          "heat": [
+            "小火",
+            "Low"
+          ],
+          "sec": 20,
+          "action": [
+            "冷锅加油和蒜末，小火搅动。",
+            "Add oil and garlic to a cool pan and stir over low heat."
+          ],
+          "cue": [
+            "闻到蒜香，颜色尚浅。",
+            "Fragrant and still pale."
+          ]
+        },
+        {
+          "id": "garlic-bok-2",
+          "name": [
+            "先放菜梗",
+            "Cook the stems"
+          ],
+          "heat": [
+            "中大火",
+            "Medium-high"
+          ],
+          "sec": 90,
+          "action": [
+            "放菜梗不停翻炒，锅底偏干可加少量水。",
+            "Toss stems continuously, adding a splash of water if dry."
+          ],
+          "cue": [
+            "梗边略透明。",
+            "Stems turn translucent at the edges."
+          ]
+        },
+        {
+          "id": "garlic-bok-3",
+          "name": [
+            "下菜叶调味",
+            "Toss in leaves"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 60,
+          "action": [
+            "放菜叶翻匀，加盐后关火装盘。菜梗过硬就再炒片刻。",
+            "Toss in leaves and salt. Cook a little longer if stems are tough. Turn off the heat."
+          ],
+          "cue": [
+            "菜叶刚软，菜梗脆嫩。",
+            "Leaves wilt and stems are tender-crisp."
+          ]
+        }
+      ],
+      "source": "https://thewoksoflife.com/garlic-baby-bok-choy/",
+      "safety": [],
+      "video": null,
+      "seasoningPrep": [
+        "蒜剁末，盐单独称好，菜叶入锅后再放盐。",
+        "Mince garlic. Measure salt separately and add it after the leaves."
+      ],
+      "image": 2,
+      "revision": 1
+    },
+    {
+      "id": "noodles",
+      "name": [
+        "葱油拌面",
+        "Scallion oil noodles"
+      ],
+      "aliases": [
+        "葱油面",
+        "congyoubanmian",
+        "cybm"
+      ],
+      "diet": "plant",
+      "staple": "noodle",
+      "taste": "savory",
+      "mins": 18,
+      "tags": [
+        "中餐 · 面食",
+        "Chinese · Noodles"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "noodle",
+          "qty": 180,
+          "unit": "g",
+          "optional": false,
+          "max": 180,
+          "role": "main"
+        },
+        {
+          "food": "onion",
+          "qty": 45,
+          "unit": "g",
+          "optional": false,
+          "max": 45,
+          "role": "seasoning"
+        },
+        {
+          "food": "oil",
+          "qty": 25,
+          "unit": "ml",
+          "optional": false,
+          "max": 25,
+          "role": "seasoning"
+        },
+        {
+          "food": "soy",
+          "qty": 15,
+          "unit": "ml",
+          "optional": false,
+          "max": 20,
+          "role": "seasoning"
+        },
+        {
+          "food": "sugar",
+          "qty": 3,
+          "unit": "g",
+          "optional": true,
+          "max": 3,
+          "role": "seasoning"
+        },
+        {
+          "food": "dark",
+          "qty": 3,
+          "unit": "ml",
+          "optional": true,
+          "max": 3,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "选不含蛋的细挂面。葱洗净擦干切段，葱白葱绿分开。大碗中放生抽，可加糖和老抽。",
+        "Use thin egg-free noodles. Wash, dry and cut scallions, separating whites and greens. Mix light soy with optional sugar and dark soy in a bowl."
+      ],
+      "steps": [
+        {
+          "id": "noodles-1",
+          "name": [
+            "慢煎葱段",
+            "Infuse the oil"
+          ],
+          "heat": [
+            "小火",
+            "Low"
+          ],
+          "sec": 300,
+          "action": [
+            "葱白和油一起下锅，约两分钟后加入葱绿。全程小火，勤翻动。",
+            "Start whites in cold oil. After about two minutes add greens. Stir often."
+          ],
+          "cue": [
+            "葱段金黄即关火，别炸黑。",
+            "Turn off when golden, before they burn."
+          ]
+        },
+        {
+          "id": "noodles-2",
+          "name": [
+            "煮面",
+            "Boil noodles"
+          ],
+          "heat": [
+            "中大火",
+            "Medium-high"
+          ],
+          "sec": 0,
+          "action": [
+            "另起锅烧开水，放面拨散。按包装时间煮，捞出沥水。",
+            "Bring a separate pot of water to a boil. Stir in noodles and cook per pack directions. Drain."
+          ],
+          "cue": [
+            "咬开无硬芯，面条仍有弹性。",
+            "Tender, with no hard core."
+          ]
+        },
+        {
+          "id": "noodles-3",
+          "name": [
+            "趁热拌匀",
+            "Toss while hot"
+          ],
+          "heat": [
+            "关火",
+            "Off"
+          ],
+          "sec": 0,
+          "action": [
+            "面条放到酱汁碗里，分次拌入稍冷却的葱油和葱段。太干加少量面汤。",
+            "Add noodles to sauce. Toss with slightly cooled oil and scallions. Loosen with noodle water if needed."
+          ],
+          "cue": [
+            "每根面条都裹上酱汁。",
+            "Sauce coats each strand."
+          ]
+        }
+      ],
+      "source": "https://thewoksoflife.com/soy-scallion-noodles-cong-ban-mian/",
+      "safety": [],
+      "video": null,
+      "seasoningPrep": [
+        "葱擦干切段，葱白和葱绿分开。生抽打底，可加糖和老抽。",
+        "Dry and cut scallions, separating whites and greens. Start with light soy, adding optional sugar and dark soy."
+      ],
+      "image": 3,
+      "revision": 1
+    },
+    {
+      "id": "chicken",
+      "name": [
+        "香辣西兰花炒鸡片",
+        "Chili chicken & broccoli"
+      ],
+      "aliases": [
+        "鸡肉炒西兰花",
+        "鸡片",
+        "炒鸡",
+        "辣炒鸡胸"
+      ],
+      "diet": "meat",
+      "staple": "side",
+      "taste": "spicy",
+      "mins": 22,
+      "tags": [
+        "中餐 · 肉菜",
+        "Chinese · Chicken"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "chicken",
+          "qty": 240,
+          "unit": "g",
+          "optional": false,
+          "max": 240,
+          "role": "main"
+        },
+        {
+          "food": "broccoli",
+          "qty": 220,
+          "unit": "g",
+          "optional": false,
+          "max": 220,
+          "role": "main"
+        },
+        {
+          "food": "oil",
+          "qty": 15,
+          "unit": "ml",
+          "optional": false,
+          "max": 15,
+          "role": "seasoning"
+        },
+        {
+          "food": "soy",
+          "qty": 12,
+          "unit": "ml",
+          "optional": false,
+          "max": 18,
+          "role": "seasoning"
+        },
+        {
+          "food": "chili",
+          "qty": 1,
+          "unit": "g",
+          "optional": false,
+          "max": 3,
+          "role": "seasoning"
+        },
+        {
+          "food": "garlic",
+          "qty": 6,
+          "unit": "g",
+          "optional": true,
+          "max": 6,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "选冷藏去骨鸡胸，备食品温度计。先洗切西兰花、切蒜。用单独的板和刀把鸡胸切成约 1 厘米厚的片，处理后洗手，清洗刀板。",
+        "Use chilled boneless breast and a food thermometer. Wash and cut broccoli first, then mince optional garlic. Slice chicken about 1 cm thick on a separate board. Wash hands and utensils."
+      ],
+      "steps": [
+        {
+          "id": "chicken-1",
+          "name": [
+            "焯西兰花",
+            "Blanch broccoli"
+          ],
+          "heat": [
+            "大火",
+            "High"
+          ],
+          "sec": 120,
+          "action": [
+            "水开后放入小朵西兰花，煮好捞出沥水。",
+            "Drop florets into boiling water and drain when tender-crisp."
+          ],
+          "cue": [
+            "颜色鲜绿，梗能扎入。",
+            "Bright green with pierceable stems."
+          ]
+        },
+        {
+          "id": "chicken-2",
+          "name": [
+            "煎炒鸡片",
+            "Sear chicken"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 240,
+          "action": [
+            "炒锅温油下鸡片，单层铺开，翻面后下辣椒和可选的蒜，翻炒避免焦糊。",
+            "Warm oil, spread chicken in one layer and flip. Add chili and optional garlic. Stir to avoid burning."
+          ],
+          "cue": [
+            "两面上色，下一步还需测温。",
+            "Lightly browned. Check temperature in the next step."
+          ]
+        },
+        {
+          "id": "chicken-3",
+          "name": [
+            "合炒并测温",
+            "Combine and check"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 90,
+          "action": [
+            "加西兰花和生抽炒匀。温度计从侧面插入最厚鸡片中心，不碰锅。未达标就继续加热再测。",
+            "Add broccoli and soy. Probe the thickest piece from the side into the center, avoiding the pan. Keep cooking and retest if needed."
+          ],
+          "cue": [
+            "鸡肉中心至少 74°C 才能关火装盘。",
+            "Reach at least 74°C in the center before serving."
+          ]
+        }
+      ],
+      "source": "https://www.bbcgoodfood.com/recipes/stir-fried-chicken-broccoli-brown-rice",
+      "safety": [
+        "temp"
+      ],
+      "video": null,
+      "seasoningPrep": [
+        "辣椒剪段，生抽量好，蒜可选。先少放辣椒。",
+        "Snip chili and measure soy. Garlic is optional. Start with less chili."
+      ],
+      "image": 4,
+      "revision": 1
+    },
+    {
+      "id": "potato",
+      "name": [
+        "烤红薯",
+        "Baked sweet potatoes"
+      ],
+      "aliases": [
+        "烤地瓜",
+        "kaohongshu",
+        "烤箱"
+      ],
+      "diet": "plant",
+      "staple": "side",
+      "taste": "sweet",
+      "mins": 65,
+      "tags": [
+        "西式 · 烘烤",
+        "Western · Baking"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "sweet",
+          "qty": 2,
+          "unit": "pc",
+          "optional": false,
+          "max": 2,
+          "role": "main"
+        },
+        {
+          "food": "oil",
+          "qty": 5,
+          "unit": "ml",
+          "optional": true,
+          "max": 5,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "选每个约 200 克、粗细接近的红薯。刷洗擦干，去掉坏点，用叉子在表皮扎几个小孔。备烤盘和隔热手套。",
+        "Choose similarly sized sweet potatoes, about 200 g each. Scrub, dry, trim blemishes and pierce skin with a fork. Prepare a tray and oven gloves."
+      ],
+      "steps": [
+        {
+          "id": "potato-1",
+          "name": [
+            "预热烤箱",
+            "Preheat"
+          ],
+          "heat": [
+            "200°C",
+            "200°C"
+          ],
+          "sec": 0,
+          "action": [
+            "普通烤箱预热至 200°C，热风用 180°C。把红薯放上烤盘，可薄抹油。",
+            "Preheat to 200°C or 180°C fan. Set potatoes on a tray and lightly oil if desired."
+          ],
+          "cue": [
+            "预热完成再入炉。",
+            "Wait until the oven reaches temperature."
+          ]
+        },
+        {
+          "id": "potato-2",
+          "name": [
+            "烤至软糯",
+            "Bake until tender"
+          ],
+          "heat": [
+            "200°C / 热风 180°C",
+            "200°C / 180°C fan"
+          ],
+          "sec": 3000,
+          "action": [
+            "放中层烤约 50 至 55 分钟。戴隔热手套取盘试扎，仍硬就每次加烤 5 分钟再查。",
+            "Bake on the middle rack for about 50–55 minutes. Use oven gloves to check. If firm, bake in five-minute increments."
+          ],
+          "cue": [
+            "竹签能轻松穿透中心，关掉烤箱。",
+            "A skewer slides through the center easily. Switch oven off."
+          ]
+        },
+        {
+          "id": "potato-3",
+          "name": [
+            "稍凉再吃",
+            "Cool briefly"
+          ],
+          "heat": [
+            "关火",
+            "Off"
+          ],
+          "sec": 300,
+          "action": [
+            "烤盘放在耐热台面，稍凉再掰开，避开热蒸汽。",
+            "Rest tray on a heatproof surface. Split carefully away from escaping steam."
+          ],
+          "cue": [
+            "中心松软，温度适口再吃。",
+            "Soft inside and cool enough to eat."
+          ]
+        }
+      ],
+      "source": "https://www.bbcgoodfood.com/howto/guide/how-cook-sweet-potatoes",
+      "safety": [],
+      "video": null,
+      "seasoningPrep": [
+        "可用少量油薄涂表皮，也可以直接干烤。",
+        "Optionally brush the skins with oil or roast them dry."
+      ],
+      "image": 5,
+      "revision": 1
+    },
+    {
+      "id": "pork-potato",
+      "name": [
+        "土豆炒肉片",
+        "Pork & potatoes"
+      ],
+      "aliases": [
+        "土豆肉片",
+        "tudouchaoroupian",
+        "tdcrp"
+      ],
+      "diet": "meat",
+      "staple": "side",
+      "taste": "savory",
+      "mins": 20,
+      "tags": [
+        "家常 · 小炒",
+        "Chinese · Stir-fry"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "pork",
+          "qty": 180,
+          "unit": "g",
+          "optional": false,
+          "max": 180,
+          "role": "main"
+        },
+        {
+          "food": "potato",
+          "qty": 260,
+          "unit": "g",
+          "optional": false,
+          "max": 260,
+          "role": "main"
+        },
+        {
+          "food": "oil",
+          "qty": 15,
+          "unit": "ml",
+          "optional": false,
+          "max": 15,
+          "role": "seasoning"
+        },
+        {
+          "food": "soy",
+          "qty": 12,
+          "unit": "ml",
+          "optional": false,
+          "max": 16,
+          "role": "seasoning"
+        },
+        {
+          "food": "garlic",
+          "qty": 5,
+          "unit": "g",
+          "optional": true,
+          "max": 5,
+          "role": "seasoning"
+        },
+        {
+          "food": "onion",
+          "qty": 6,
+          "unit": "g",
+          "optional": true,
+          "max": 6,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "选猪里脊。先把土豆切成 3 毫米薄片，冲掉淀粉沥干。另用生肉刀板把肉切薄，拌一半生抽，洗手。",
+        "Use lean pork loin. Slice potato 3 mm thick, rinse and drain. On a separate board, slice pork thinly and toss with half the soy. Wash hands."
+      ],
+      "steps": [
+        {
+          "id": "pork-potato-1",
+          "name": [
+            "炒土豆",
+            "Soften potatoes"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 240,
+          "action": [
+            "一半油温热后铺开土豆片，翻炒。加两勺水，盖盖焖一会儿再盛出。",
+            "Heat half the oil. Toss potatoes, add two spoonfuls of water, cover briefly and transfer to a plate."
+          ],
+          "cue": [
+            "筷子能轻松扎入。",
+            "A chopstick slips through."
+          ]
+        },
+        {
+          "id": "pork-potato-2",
+          "name": [
+            "炒肉片",
+            "Sear pork"
+          ],
+          "heat": [
+            "中大火",
+            "Medium-high"
+          ],
+          "sec": 180,
+          "action": [
+            "余油下锅，铺开肉片，翻面炒散。喜欢蒜香就放蒜末。",
+            "Heat remaining oil. Spread pork in one layer, turn and separate. Add minced garlic if using."
+          ],
+          "cue": [
+            "肉片散开，继续合炒至熟。",
+            "Slices separate. Finish cooking in the next step."
+          ]
+        },
+        {
+          "id": "pork-potato-3",
+          "name": [
+            "合炒调味",
+            "Combine"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 90,
+          "action": [
+            "放回土豆，加余下生抽翻匀，可撒葱花。最厚肉片未到 71°C 就继续加热。",
+            "Return potatoes with remaining soy. Toss and add optional scallion. Cook longer if needed."
+          ],
+          "cue": [
+            "肉片中心达到 71°C，关火盛出。",
+            "Reach 71°C in the thickest slice. Turn off heat."
+          ]
+        }
+      ],
+      "source": "",
+      "safety": [
+        "temp"
+      ],
+      "video": null,
+      "seasoningPrep": [
+        "生抽分两份，一份腌肉，一份合炒。油分两次用。",
+        "Divide soy between the marinade and finishing sauce. Reserve half the oil for the pork."
+      ],
+      "image": 6,
+      "revision": 1
+    },
+    {
+      "id": "pepper-beef",
+      "name": [
+        "黑椒牛柳",
+        "Black pepper beef"
+      ],
+      "aliases": [
+        "黑椒牛肉",
+        "heijiaoniuliu",
+        "hjnl"
+      ],
+      "diet": "meat",
+      "staple": "side",
+      "taste": "savory",
+      "mins": 22,
+      "tags": [
+        "家常 · 小炒",
+        "Chinese · Stir-fry"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "beef",
+          "qty": 220,
+          "unit": "g",
+          "optional": false,
+          "max": 220,
+          "role": "main"
+        },
+        {
+          "food": "green",
+          "qty": 100,
+          "unit": "g",
+          "optional": false,
+          "max": 100,
+          "role": "main"
+        },
+        {
+          "food": "bulb",
+          "qty": 90,
+          "unit": "g",
+          "optional": false,
+          "max": 90,
+          "role": "main"
+        },
+        {
+          "food": "black",
+          "qty": 1,
+          "unit": "g",
+          "optional": false,
+          "max": 2,
+          "role": "seasoning"
+        },
+        {
+          "food": "soy",
+          "qty": 15,
+          "unit": "ml",
+          "optional": false,
+          "max": 15,
+          "role": "seasoning"
+        },
+        {
+          "food": "oil",
+          "qty": 16,
+          "unit": "ml",
+          "optional": false,
+          "max": 16,
+          "role": "seasoning"
+        },
+        {
+          "food": "starch",
+          "qty": 5,
+          "unit": "g",
+          "optional": true,
+          "max": 5,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "洋葱和青椒切条。另板将牛里脊逆纹切成约 1 厘米粗的条。加一半生抽和可选淀粉抓匀，洗手。",
+        "Slice onion and pepper. Cut beef across the grain into 1 cm strips on a meat board. Coat with half the soy and optional starch. Wash hands."
+      ],
+      "steps": [
+        {
+          "id": "pepper-beef-1",
+          "name": [
+            "炒蔬菜",
+            "Sauté vegetables"
+          ],
+          "heat": [
+            "中大火",
+            "Medium-high"
+          ],
+          "sec": 120,
+          "action": [
+            "用一半油先炒洋葱，再加青椒，炒好盛出。",
+            "Use half the oil. Cook onion first, then add pepper and transfer to a plate."
+          ],
+          "cue": [
+            "洋葱边缘透明，青椒仍脆。",
+            "Onion edges turn clear and pepper stays crisp."
+          ]
+        },
+        {
+          "id": "pepper-beef-2",
+          "name": [
+            "煎牛柳",
+            "Sear the beef"
+          ],
+          "heat": [
+            "中大火",
+            "Medium-high"
+          ],
+          "sec": 240,
+          "action": [
+            "余油温热后放牛肉，铺平稍煎再翻面。锅小就分批炒。",
+            "Heat remaining oil and sear beef in a single layer. Turn and cook in batches if needed."
+          ],
+          "cue": [
+            "表面出现褐色焦边。",
+            "Edges are browned."
+          ]
+        },
+        {
+          "id": "pepper-beef-3",
+          "name": [
+            "撒黑椒",
+            "Season"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 90,
+          "action": [
+            "倒回蔬菜，加剩下的生抽和现磨黑胡椒，翻匀。",
+            "Return vegetables, add remaining soy and freshly ground pepper. Toss well."
+          ],
+          "cue": [
+            "最厚牛肉条中心达 71°C 后关火。",
+            "Cook the thickest strip to 71°C and turn off heat."
+          ]
+        }
+      ],
+      "source": "",
+      "safety": [
+        "temp"
+      ],
+      "video": null,
+      "seasoningPrep": [
+        "生抽一半腌牛肉，一半调味。淀粉可选，黑胡椒最后撒。",
+        "Divide soy between the marinade and sauce. Starch is optional. Add pepper at the end."
+      ],
+      "image": 7,
+      "revision": 1
+    },
+    {
+      "id": "scallion-lamb",
+      "name": [
+        "葱爆羊肉",
+        "Scallion lamb"
+      ],
+      "aliases": [
+        "大葱炒羊肉",
+        "congbaoyangrou",
+        "cbyr"
+      ],
+      "diet": "meat",
+      "staple": "side",
+      "taste": "savory",
+      "mins": 16,
+      "tags": [
+        "中餐 · 爆炒",
+        "Chinese · Wok"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "lamb",
+          "qty": 220,
+          "unit": "g",
+          "optional": false,
+          "max": 220,
+          "role": "main"
+        },
+        {
+          "food": "scallion",
+          "qty": 120,
+          "unit": "g",
+          "optional": false,
+          "max": 120,
+          "role": "main"
+        },
+        {
+          "food": "oil",
+          "qty": 15,
+          "unit": "ml",
+          "optional": false,
+          "max": 15,
+          "role": "seasoning"
+        },
+        {
+          "food": "soy",
+          "qty": 12,
+          "unit": "ml",
+          "optional": false,
+          "max": 16,
+          "role": "seasoning"
+        },
+        {
+          "food": "cumin",
+          "qty": 1,
+          "unit": "g",
+          "optional": true,
+          "max": 1,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "大葱斜切厚片，葱白葱绿分开。另板将羊腿肉切薄片；冷冻肉片先在冰箱解冻，吸干水分。",
+        "Slice scallions diagonally, separating whites and greens. Slice lamb leg thin on a separate board. Thaw frozen slices in the fridge and pat dry."
+      ],
+      "steps": [
+        {
+          "id": "scallion-lamb-1",
+          "name": [
+            "煸葱白",
+            "Sizzle scallions"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 40,
+          "action": [
+            "热油中放一半葱白，翻动防焦。",
+            "Add half the scallion whites to warm oil. Stir to avoid burning."
+          ],
+          "cue": [
+            "闻到葱香，边缘微黄。",
+            "Fragrant with golden edges."
+          ]
+        },
+        {
+          "id": "scallion-lamb-2",
+          "name": [
+            "炒散羊肉",
+            "Separate the lamb"
+          ],
+          "heat": [
+            "中大火",
+            "Medium-high"
+          ],
+          "sec": 180,
+          "action": [
+            "放羊肉片，迅速拨散。出水多就分批，避免焖煮。",
+            "Add lamb and stir to separate. Work in batches if liquid pools."
+          ],
+          "cue": [
+            "肉片铺开，没有结成团。",
+            "No clumps remain."
+          ]
+        },
+        {
+          "id": "scallion-lamb-3",
+          "name": [
+            "收汁出锅",
+            "Finish"
+          ],
+          "heat": [
+            "中大火",
+            "Medium-high"
+          ],
+          "sec": 80,
+          "action": [
+            "下余下的葱和生抽，按喜好撒孜然。翻炒到羊肉中心达 71°C。",
+            "Add remaining scallions and soy. Season with optional cumin. Toss until the thickest piece reaches 71°C."
+          ],
+          "cue": [
+            "葱刚变软，肉已熟，关火。",
+            "Scallions soften and lamb is cooked. Turn off heat."
+          ]
+        }
+      ],
+      "source": "",
+      "safety": [
+        "temp"
+      ],
+      "video": null,
+      "seasoningPrep": [
+        "葱白与葱绿分开，生抽单独量好。孜然按喜好添加。",
+        "Separate scallion whites and greens. Measure soy. Cumin is optional."
+      ],
+      "image": 8,
+      "revision": 1
+    },
+    {
+      "id": "ginger-duck",
+      "name": [
+        "姜香焖鸭",
+        "Ginger braised duck"
+      ],
+      "aliases": [
+        "红烧鸭",
+        "jiangxiangmenya",
+        "jxmy"
+      ],
+      "diet": "meat",
+      "staple": "side",
+      "taste": "savory",
+      "mins": 55,
+      "tags": [
+        "中餐 · 焖炖",
+        "Chinese · Braise"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "duck",
+          "qty": 450,
+          "unit": "g",
+          "optional": false,
+          "max": 450,
+          "role": "main"
+        },
+        {
+          "food": "ginger",
+          "qty": 30,
+          "unit": "g",
+          "optional": false,
+          "max": 30,
+          "role": "seasoning"
+        },
+        {
+          "food": "soy",
+          "qty": 22,
+          "unit": "ml",
+          "optional": false,
+          "max": 22,
+          "role": "seasoning"
+        },
+        {
+          "food": "dark",
+          "qty": 5,
+          "unit": "ml",
+          "optional": false,
+          "max": 5,
+          "role": "seasoning"
+        },
+        {
+          "food": "anise",
+          "qty": 1,
+          "unit": "g",
+          "optional": true,
+          "max": 1,
+          "role": "seasoning"
+        },
+        {
+          "food": "sugar",
+          "qty": 4,
+          "unit": "g",
+          "optional": true,
+          "max": 4,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "选带皮去骨鸭腿肉。姜切片，鸭肉另板切成 3 厘米块。擦干表面，洗手，备约 350 毫升热水。",
+        "Use skin-on boneless duck leg. Slice ginger, cube duck into 3 cm pieces on a separate board and pat dry. Wash hands. Prepare 350 ml hot water."
+      ],
+      "steps": [
+        {
+          "id": "ginger-duck-1",
+          "name": [
+            "煎出鸭油",
+            "Render the fat"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 360,
+          "action": [
+            "鸭皮朝下放进冷锅，开中火。煎出油后翻面，放姜片。",
+            "Place duck skin down in a cold pan. Heat to medium. Turn once fat renders and add ginger."
+          ],
+          "cue": [
+            "鸭皮金黄，锅底有薄油。",
+            "Skin is golden and fat coats the pan."
+          ]
+        },
+        {
+          "id": "ginger-duck-2",
+          "name": [
+            "加水焖煮",
+            "Braise gently"
+          ],
+          "heat": [
+            "小火",
+            "Low"
+          ],
+          "sec": 1800,
+          "action": [
+            "放生抽、老抽，可加八角和糖。加热水到鸭块一半高度，煮开后盖盖转小火，途中检查水量。",
+            "Add both soy sauces, optional star anise and sugar. Add hot water halfway up duck. Bring to a boil, cover and simmer. Check liquid periodically."
+          ],
+          "cue": [
+            "鸭肉变嫩，汤汁没有烧干。",
+            "Duck is tender and liquid remains."
+          ]
+        },
+        {
+          "id": "ginger-duck-3",
+          "name": [
+            "收汁测温",
+            "Reduce and check"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 240,
+          "action": [
+            "开盖翻动收汁。温度计插入最厚鸭块，温度不够就加水继续焖。",
+            "Uncover and stir to reduce. Probe the thickest piece. Add water and simmer longer if needed."
+          ],
+          "cue": [
+            "中心至少 74°C，关火；如加了八角，取出。",
+            "Reach at least 74°C. Turn off heat and remove any star anise."
+          ]
+        }
+      ],
+      "source": "",
+      "safety": [
+        "temp"
+      ],
+      "video": null,
+      "seasoningPrep": [
+        "姜切片，生抽和老抽量好。八角和糖可省。",
+        "Slice ginger and measure both soy sauces. Star anise and sugar are optional."
+      ],
+      "image": 9,
+      "revision": 1
+    },
+    {
+      "id": "mushroom-chicken",
+      "name": [
+        "香菇鸡丁",
+        "Chicken & shiitake"
+      ],
+      "aliases": [
+        "鸡肉炒香菇",
+        "xianggujiding",
+        "xgjd"
+      ],
+      "diet": "meat",
+      "staple": "side",
+      "taste": "savory",
+      "mins": 23,
+      "tags": [
+        "家常 · 小炒",
+        "Chinese · Stir-fry"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "thigh",
+          "qty": 240,
+          "unit": "g",
+          "optional": false,
+          "max": 240,
+          "role": "main"
+        },
+        {
+          "food": "mushroom",
+          "qty": 150,
+          "unit": "g",
+          "optional": false,
+          "max": 150,
+          "role": "main"
+        },
+        {
+          "food": "oil",
+          "qty": 15,
+          "unit": "ml",
+          "optional": false,
+          "max": 15,
+          "role": "seasoning"
+        },
+        {
+          "food": "soy",
+          "qty": 15,
+          "unit": "ml",
+          "optional": false,
+          "max": 15,
+          "role": "seasoning"
+        },
+        {
+          "food": "ginger",
+          "qty": 6,
+          "unit": "g",
+          "optional": true,
+          "max": 6,
+          "role": "seasoning"
+        },
+        {
+          "food": "onion",
+          "qty": 5,
+          "unit": "g",
+          "optional": true,
+          "max": 5,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "选去骨鸡腿。香菇洗净去硬蒂切块。用生肉刀板把鸡肉切成 2 厘米丁，洗手并清洁刀板。",
+        "Choose boneless thighs. Wash mushrooms, remove tough stems and quarter. Dice chicken into 2 cm cubes on a separate board. Wash hands and utensils."
+      ],
+      "steps": [
+        {
+          "id": "mushroom-chicken-1",
+          "name": [
+            "煎鸡丁",
+            "Brown chicken"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 240,
+          "action": [
+            "锅中油温热后放鸡丁，可加姜片。摊开煎，翻动几次。",
+            "Warm oil and add chicken and optional ginger. Spread out and turn several times."
+          ],
+          "cue": [
+            "鸡丁表面微黄，仍要继续加热。",
+            "Lightly browned. Keep cooking."
+          ]
+        },
+        {
+          "id": "mushroom-chicken-2",
+          "name": [
+            "焖香菇",
+            "Simmer mushrooms"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 300,
+          "action": [
+            "加香菇、生抽和三勺水翻匀，盖上焖煮。汁太少就再加一点热水。",
+            "Stir in mushrooms, soy and three spoonfuls of water. Cover and cook. Add water if dry."
+          ],
+          "cue": [
+            "香菇变软，锅内仍有少许汁。",
+            "Mushrooms soften and a little sauce remains."
+          ]
+        },
+        {
+          "id": "mushroom-chicken-3",
+          "name": [
+            "测温出锅",
+            "Check and serve"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 60,
+          "action": [
+            "开盖翻炒，用温度计检查最大鸡丁，不够热就继续加热。",
+            "Uncover, toss and check the largest cube with a thermometer. Continue cooking if needed."
+          ],
+          "cue": [
+            "鸡肉中心至少 74°C，关火，可撒葱花。",
+            "Chicken reaches at least 74°C. Turn off heat and garnish with optional scallion."
+          ]
+        }
+      ],
+      "source": "",
+      "safety": [
+        "temp"
+      ],
+      "video": null,
+      "seasoningPrep": [
+        "油和生抽分开放，姜切片、葱切末，后两样可省。",
+        "Keep oil and soy separate. Slice optional ginger and chop optional scallion."
+      ],
+      "image": 10,
+      "revision": 1
+    },
+    {
+      "id": "garlic-shrimp",
+      "name": [
+        "蒜蓉虾仁",
+        "Garlic shrimp"
+      ],
+      "aliases": [
+        "蒜香虾",
+        "suanrongxiaren",
+        "srxr"
+      ],
+      "diet": "seafood",
+      "staple": "side",
+      "taste": "mild",
+      "mins": 13,
+      "tags": [
+        "海鲜 · 快炒",
+        "Seafood · Stir-fry"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "shrimp",
+          "qty": 240,
+          "unit": "g",
+          "optional": false,
+          "max": 240,
+          "role": "main"
+        },
+        {
+          "food": "garlic",
+          "qty": 15,
+          "unit": "g",
+          "optional": false,
+          "max": 20,
+          "role": "seasoning"
+        },
+        {
+          "food": "oil",
+          "qty": 12,
+          "unit": "ml",
+          "optional": false,
+          "max": 12,
+          "role": "seasoning"
+        },
+        {
+          "food": "salt",
+          "qty": 1,
+          "unit": "g",
+          "optional": false,
+          "max": 2,
+          "role": "seasoning"
+        },
+        {
+          "food": "onion",
+          "qty": 5,
+          "unit": "g",
+          "optional": true,
+          "max": 5,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "选去壳去虾线的生虾仁，解冻后擦干。蒜切末，另备干净的熟食盘。",
+        "Use peeled, deveined raw shrimp. Thaw in the fridge and pat dry. Mince garlic and prepare a clean serving plate."
+      ],
+      "steps": [
+        {
+          "id": "garlic-shrimp-1",
+          "name": [
+            "小火炒蒜",
+            "Soften garlic"
+          ],
+          "heat": [
+            "小火",
+            "Low"
+          ],
+          "sec": 30,
+          "action": [
+            "冷锅下油和蒜末，慢慢加热，留意颜色。",
+            "Warm oil and garlic together over low heat. Watch the color."
+          ],
+          "cue": [
+            "蒜香出来，尚未变褐。",
+            "Fragrant but not brown."
+          ]
+        },
+        {
+          "id": "garlic-shrimp-2",
+          "name": [
+            "翻炒虾仁",
+            "Cook shrimp"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 150,
+          "action": [
+            "虾仁铺平，一面变色后翻面。加入少量盐，继续翻炒。",
+            "Lay shrimp flat and turn as the edges change color. Add a little salt and toss."
+          ],
+          "cue": [
+            "虾仁卷曲，检查最厚的部分。",
+            "Shrimp curl. Check the thickest one."
+          ]
+        },
+        {
+          "id": "garlic-shrimp-3",
+          "name": [
+            "检查熟度",
+            "Check doneness"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 30,
+          "action": [
+            "剖开最大的一只，中心仍有透明部分就继续炒，可加葱花。",
+            "Cut into the largest shrimp. Cook longer if any part looks translucent. Add optional scallion."
+          ],
+          "cue": [
+            "虾肉通体呈珍珠白、不透明，关火。",
+            "Flesh is pearly and opaque throughout. Turn off heat."
+          ]
+        }
+      ],
+      "source": "",
+      "safety": [
+        "temp"
+      ],
+      "video": null,
+      "seasoningPrep": [
+        "蒜切末，盐从少量开始。葱花可省。",
+        "Mince garlic. Use the low end of the salt range. Scallion is optional."
+      ],
+      "image": 11,
+      "revision": 1
+    },
+    {
+      "id": "steam-fish",
+      "name": [
+        "葱姜清蒸鱼片",
+        "Steamed ginger fish"
+      ],
+      "aliases": [
+        "清蒸鱼",
+        "qingzhengyu",
+        "qzy"
+      ],
+      "diet": "seafood",
+      "staple": "side",
+      "taste": "mild",
+      "mins": 18,
+      "tags": [
+        "海鲜 · 清蒸",
+        "Seafood · Steamed"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "fish",
+          "qty": 300,
+          "unit": "g",
+          "optional": false,
+          "max": 300,
+          "role": "main"
+        },
+        {
+          "food": "ginger",
+          "qty": 12,
+          "unit": "g",
+          "optional": false,
+          "max": 12,
+          "role": "seasoning"
+        },
+        {
+          "food": "onion",
+          "qty": 12,
+          "unit": "g",
+          "optional": false,
+          "max": 12,
+          "role": "seasoning"
+        },
+        {
+          "food": "soy",
+          "qty": 10,
+          "unit": "ml",
+          "optional": false,
+          "max": 15,
+          "role": "seasoning"
+        },
+        {
+          "food": "sesame",
+          "qty": 3,
+          "unit": "ml",
+          "optional": true,
+          "max": 3,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "选去刺白肉鱼柳，切成厚约 2 厘米的块。葱姜切丝，准备耐热浅盘和蒸架。",
+        "Choose boneless white fish. Cut into pieces about 2 cm thick. Shred ginger and scallions. Use a heatproof plate and rack."
+      ],
+      "steps": [
+        {
+          "id": "steam-fish-1",
+          "name": [
+            "摆盘烧水",
+            "Prepare steamer"
+          ],
+          "heat": [
+            "大火",
+            "High"
+          ],
+          "sec": 0,
+          "action": [
+            "蒸锅加水，水位低于蒸架。鱼块单层摆盘，铺姜丝。",
+            "Keep water below the rack. Arrange fish in one layer on the plate and scatter ginger over it."
+          ],
+          "cue": [
+            "锅里水烧开，蒸汽充足。",
+            "Water boils and steam rises steadily."
+          ]
+        },
+        {
+          "id": "steam-fish-2",
+          "name": [
+            "上锅蒸鱼",
+            "Steam the fish"
+          ],
+          "heat": [
+            "大火",
+            "High"
+          ],
+          "sec": 480,
+          "action": [
+            "小心放入鱼盘，盖盖蒸。检查最厚一块中心，未熟就每次加蒸一分钟。",
+            "Set the plate on the rack and cover. Check the thickest piece, adding a minute at a time as needed."
+          ],
+          "cue": [
+            "中心达 63°C 或鱼肉不透明且容易分层。",
+            "Reach 63°C or cook until opaque and easy to flake."
+          ]
+        },
+        {
+          "id": "steam-fish-3",
+          "name": [
+            "淋汁",
+            "Dress the fish"
+          ],
+          "heat": [
+            "关火",
+            "Off"
+          ],
+          "sec": 0,
+          "action": [
+            "关火，开盖时避开蒸汽。戴隔热手套取盘，撒葱丝，淋生抽和可选香油。",
+            "Turn off heat and open away from your face. Use oven gloves. Top with scallions, soy and optional sesame oil."
+          ],
+          "cue": [
+            "端盘小心烫手，吃前留意细刺。",
+            "Handle carefully and check for stray bones."
+          ]
+        }
+      ],
+      "source": "",
+      "safety": [
+        "temp"
+      ],
+      "video": null,
+      "seasoningPrep": [
+        "姜丝垫在鱼上，葱丝和生抽留到出锅，香油可省。",
+        "Top fish with ginger. Reserve scallion and soy for serving. Sesame oil is optional."
+      ],
+      "image": 12,
+      "revision": 1
+    },
+    {
+      "id": "squid-pepper",
+      "name": [
+        "青椒炒鱿鱼",
+        "Squid with peppers"
+      ],
+      "aliases": [
+        "炒鱿鱼",
+        "qingjiaochaoyouyu",
+        "qjcyy"
+      ],
+      "diet": "seafood",
+      "staple": "side",
+      "taste": "savory",
+      "mins": 16,
+      "tags": [
+        "海鲜 · 快炒",
+        "Seafood · Stir-fry"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "squid",
+          "qty": 240,
+          "unit": "g",
+          "optional": false,
+          "max": 240,
+          "role": "main"
+        },
+        {
+          "food": "green",
+          "qty": 150,
+          "unit": "g",
+          "optional": false,
+          "max": 150,
+          "role": "main"
+        },
+        {
+          "food": "garlic",
+          "qty": 8,
+          "unit": "g",
+          "optional": false,
+          "max": 8,
+          "role": "seasoning"
+        },
+        {
+          "food": "oil",
+          "qty": 15,
+          "unit": "ml",
+          "optional": false,
+          "max": 15,
+          "role": "seasoning"
+        },
+        {
+          "food": "soy",
+          "qty": 10,
+          "unit": "ml",
+          "optional": false,
+          "max": 15,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "选已清理的鱿鱼花或切成约 1 厘米宽的圈，解冻后沥干。青椒去籽切片，蒜切片。",
+        "Use cleaned scored squid or 1 cm rings. Thaw in the fridge and drain. Seed and slice peppers and slice garlic."
+      ],
+      "steps": [
+        {
+          "id": "squid-pepper-1",
+          "name": [
+            "煸青椒",
+            "Sauté peppers"
+          ],
+          "heat": [
+            "中大火",
+            "Medium-high"
+          ],
+          "sec": 90,
+          "action": [
+            "锅中加油，先放蒜片，随即加青椒快速翻炒。",
+            "Warm oil, add garlic, immediately follow with peppers and toss."
+          ],
+          "cue": [
+            "青椒颜色鲜亮。",
+            "Peppers are bright green."
+          ]
+        },
+        {
+          "id": "squid-pepper-2",
+          "name": [
+            "下鱿鱼",
+            "Add squid"
+          ],
+          "heat": [
+            "中大火",
+            "Medium-high"
+          ],
+          "sec": 120,
+          "action": [
+            "放鱿鱼，平铺翻炒，锅小就分批加。",
+            "Spread squid evenly and stir-fry. Use batches if needed."
+          ],
+          "cue": [
+            "鱿鱼卷起，逐渐变白。",
+            "Squid curls and turns white."
+          ]
+        },
+        {
+          "id": "squid-pepper-3",
+          "name": [
+            "调味检查",
+            "Season and check"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 40,
+          "action": [
+            "淋生抽翻匀，检查厚处，未熟继续炒。",
+            "Toss with soy. Check the thickest piece and cook longer if needed."
+          ],
+          "cue": [
+            "鱿鱼完全不透明，中心达 63°C，关火。",
+            "Squid is opaque and reaches 63°C. Turn off heat."
+          ]
+        }
+      ],
+      "source": "",
+      "safety": [
+        "temp"
+      ],
+      "video": null,
+      "seasoningPrep": [
+        "蒜切片，生抽量好，先炒蒜，后放生抽。",
+        "Slice garlic and measure soy. Cook garlic first and add soy at the end."
+      ],
+      "image": 13,
+      "revision": 1
+    },
+    {
+      "id": "potato-shreds",
+      "name": [
+        "酸辣土豆丝",
+        "Hot & sour shredded potatoes"
+      ],
+      "aliases": [
+        "酸辣土豆丝",
+        "culiutudousi",
+        "cltds",
+        "醋溜土豆丝"
+      ],
+      "diet": "plant",
+      "staple": "side",
+      "taste": "spicy",
+      "mins": 15,
+      "tags": [
+        "素菜 · 快炒",
+        "Vegetables · Stir-fry"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "potato",
+          "qty": 350,
+          "unit": "g",
+          "optional": false,
+          "max": 350,
+          "role": "main"
+        },
+        {
+          "food": "vinegar",
+          "qty": 12,
+          "unit": "ml",
+          "optional": false,
+          "max": 20,
+          "role": "seasoning"
+        },
+        {
+          "food": "salt",
+          "qty": 1,
+          "unit": "g",
+          "optional": false,
+          "max": 2,
+          "role": "seasoning"
+        },
+        {
+          "food": "oil",
+          "qty": 14,
+          "unit": "ml",
+          "optional": false,
+          "max": 14,
+          "role": "seasoning"
+        },
+        {
+          "food": "chili",
+          "qty": 2,
+          "unit": "g",
+          "optional": false,
+          "max": 2,
+          "role": "seasoning"
+        },
+        {
+          "food": "garlic",
+          "qty": 6,
+          "unit": "g",
+          "optional": true,
+          "max": 6,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "土豆去皮切成约 2 毫米粗的丝，冲去淀粉，充分沥干。干辣椒剪段，可另切蒜末。",
+        "Peel potatoes and cut into 2 mm matchsticks. Rinse and drain well. Snip chili and chop optional garlic."
+      ],
+      "steps": [
+        {
+          "id": "potato-shreds-1",
+          "name": [
+            "温油爆香",
+            "Warm the oil"
+          ],
+          "heat": [
+            "小火",
+            "Low"
+          ],
+          "sec": 20,
+          "action": [
+            "锅中放油，加干辣椒段和可选蒜末，小火翻动。",
+            "Warm oil with dried chili and optional garlic, stirring gently."
+          ],
+          "cue": [
+            "油温热，辣椒没有变黑。",
+            "Oil is hot but chili has not blackened."
+          ]
+        },
+        {
+          "id": "potato-shreds-2",
+          "name": [
+            "快炒土豆丝",
+            "Toss potatoes"
+          ],
+          "heat": [
+            "中大火",
+            "Medium-high"
+          ],
+          "sec": 180,
+          "action": [
+            "下土豆丝，边炒边抖散。粘锅就加一勺水。",
+            "Add potato shreds and toss to separate. Add a spoonful of water if sticking."
+          ],
+          "cue": [
+            "土豆丝边缘半透明。",
+            "Edges start to turn translucent."
+          ]
+        },
+        {
+          "id": "potato-shreds-3",
+          "name": [
+            "沿锅边淋醋",
+            "Add vinegar"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 60,
+          "action": [
+            "放盐，沿锅边淋一半醋。翻匀尝味，再按喜好补醋。",
+            "Add salt and half the vinegar around the edge. Toss, taste and adjust."
+          ],
+          "cue": [
+            "土豆丝熟透无生硬芯，关火。",
+            "Cooked through with no raw core. Turn off heat."
+          ]
+        }
+      ],
+      "source": "",
+      "safety": [],
+      "video": null,
+      "seasoningPrep": [
+        "干辣椒剪段，醋先备一半，另一半尝味后再加。",
+        "Snip dried chili. Start with half the vinegar and adjust after tasting."
+      ],
+      "image": 14,
+      "revision": 1
+    },
+    {
+      "id": "cucumber",
+      "name": [
+        "蒜香拍黄瓜",
+        "Smashed cucumber"
+      ],
+      "aliases": [
+        "凉拌黄瓜",
+        "paihuanggua",
+        "phg"
+      ],
+      "diet": "plant",
+      "staple": "side",
+      "taste": "mild",
+      "mins": 10,
+      "tags": [
+        "凉菜 · 素菜",
+        "Cold dish · Vegan"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "cucumber",
+          "qty": 350,
+          "unit": "g",
+          "optional": false,
+          "max": 350,
+          "role": "main"
+        },
+        {
+          "food": "garlic",
+          "qty": 8,
+          "unit": "g",
+          "optional": false,
+          "max": 8,
+          "role": "seasoning"
+        },
+        {
+          "food": "vinegar",
+          "qty": 12,
+          "unit": "ml",
+          "optional": false,
+          "max": 18,
+          "role": "seasoning"
+        },
+        {
+          "food": "salt",
+          "qty": 2,
+          "unit": "g",
+          "optional": false,
+          "max": 2,
+          "role": "seasoning"
+        },
+        {
+          "food": "sesame",
+          "qty": 4,
+          "unit": "ml",
+          "optional": true,
+          "max": 4,
+          "role": "seasoning"
+        },
+        {
+          "food": "sugar",
+          "qty": 2,
+          "unit": "g",
+          "optional": true,
+          "max": 2,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "选硬挺黄瓜，流水搓洗。使用干净的即食菜板和刀，蒜剁成末。",
+        "Choose firm cucumbers and wash under running water. Use a clean ready-to-eat food board and mince garlic."
+      ],
+      "steps": [
+        {
+          "id": "cucumber-1",
+          "name": [
+            "拍裂切段",
+            "Smash and cut"
+          ],
+          "heat": [
+            "无需加热",
+            "No heat"
+          ],
+          "sec": 0,
+          "action": [
+            "黄瓜装入食品袋，用擀面杖轻拍至裂开，再切成小段。",
+            "Put cucumbers in a food bag and tap with a rolling pin until cracked. Cut into chunks."
+          ],
+          "cue": [
+            "裂口便于吸收调味汁。",
+            "Rough edges will hold the dressing."
+          ]
+        },
+        {
+          "id": "cucumber-2",
+          "name": [
+            "撒盐沥水",
+            "Salt and drain"
+          ],
+          "heat": [
+            "无需加热",
+            "No heat"
+          ],
+          "sec": 300,
+          "action": [
+            "拌入盐静置，倒掉碗底渗出的水。",
+            "Toss with salt, rest, then pour off the liquid."
+          ],
+          "cue": [
+            "黄瓜仍脆，碗底不积水。",
+            "Cucumber stays crisp without a puddle."
+          ]
+        },
+        {
+          "id": "cucumber-3",
+          "name": [
+            "拌匀",
+            "Dress"
+          ],
+          "heat": [
+            "无需加热",
+            "No heat"
+          ],
+          "sec": 0,
+          "action": [
+            "用蒜末和醋调汁，喜欢可加糖和香油，倒入拌匀。",
+            "Mix garlic with vinegar, optional sugar and sesame oil. Toss with cucumber."
+          ],
+          "cue": [
+            "每块都沾上汁，现拌现吃。",
+            "Serve freshly dressed."
+          ]
+        }
+      ],
+      "source": "",
+      "safety": [],
+      "video": null,
+      "seasoningPrep": [
+        "蒜末加醋，可加糖和香油。盐用于腌黄瓜，不放入调味汁。",
+        "Combine garlic and vinegar with optional sugar and sesame oil. Reserve salt for draining the cucumbers."
+      ],
+      "image": 15,
+      "revision": 1
+    },
+    {
+      "id": "soy-tofu",
+      "name": [
+        "葱烧豆腐",
+        "Soy-glazed tofu"
+      ],
+      "aliases": [
+        "家常豆腐",
+        "congshaodoufu",
+        "csdf"
+      ],
+      "diet": "plant",
+      "staple": "side",
+      "taste": "savory",
+      "mins": 18,
+      "tags": [
+        "素菜 · 煎烧",
+        "Tofu · Pan-fried"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "tofu",
+          "qty": 350,
+          "unit": "g",
+          "optional": false,
+          "max": 350,
+          "role": "main"
+        },
+        {
+          "food": "onion",
+          "qty": 15,
+          "unit": "g",
+          "optional": false,
+          "max": 15,
+          "role": "seasoning"
+        },
+        {
+          "food": "oil",
+          "qty": 18,
+          "unit": "ml",
+          "optional": false,
+          "max": 18,
+          "role": "seasoning"
+        },
+        {
+          "food": "soy",
+          "qty": 15,
+          "unit": "ml",
+          "optional": false,
+          "max": 20,
+          "role": "seasoning"
+        },
+        {
+          "food": "sugar",
+          "qty": 3,
+          "unit": "g",
+          "optional": true,
+          "max": 3,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "选老豆腐，切 1 厘米厚的片，用厨房纸吸干。葱白、葱绿分别切碎，生抽加 80 毫升水调匀。",
+        "Slice firm tofu 1 cm thick and pat dry. Chop scallion whites and greens separately. Mix soy with 80 ml water."
+      ],
+      "steps": [
+        {
+          "id": "soy-tofu-1",
+          "name": [
+            "煎第一面",
+            "Sear one side"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 210,
+          "action": [
+            "平底锅加油，豆腐单层放下，不要急着移动。",
+            "Heat oil in a skillet, lay tofu flat and leave undisturbed."
+          ],
+          "cue": [
+            "底面金黄，轻推能移动。",
+            "Golden underneath and releases easily."
+          ]
+        },
+        {
+          "id": "soy-tofu-2",
+          "name": [
+            "翻面煎香",
+            "Flip tofu"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 150,
+          "action": [
+            "用宽铲翻面，放入葱白。",
+            "Flip each slice with a wide spatula. Add scallion whites."
+          ],
+          "cue": [
+            "第二面也有薄脆外壳。",
+            "Both sides have a light crust."
+          ]
+        },
+        {
+          "id": "soy-tofu-3",
+          "name": [
+            "焖汁",
+            "Glaze"
+          ],
+          "heat": [
+            "小火",
+            "Low"
+          ],
+          "sec": 180,
+          "action": [
+            "沿锅边慢慢倒入调味汁，可加糖。小火焖，轻晃锅身，再撒葱绿。",
+            "Pour sauce slowly down the pan edge. Add optional sugar and simmer. Swirl gently and top with scallion greens."
+          ],
+          "cue": [
+            "汁变少并裹住豆腐，关火。",
+            "Sauce coats the tofu. Turn off heat."
+          ]
+        }
+      ],
+      "source": "",
+      "safety": [],
+      "video": null,
+      "seasoningPrep": [
+        "生抽兑水调汁，糖可选。葱白和葱绿分别切碎。",
+        "Dilute soy with water and optional sugar. Chop scallion whites and greens separately."
+      ],
+      "image": 16,
+      "revision": 1
+    },
+    {
+      "id": "egg-soup",
+      "name": [
+        "番茄蛋花汤",
+        "Tomato egg drop soup"
+      ],
+      "aliases": [
+        "西红柿鸡蛋汤",
+        "fanqiedanhuatang",
+        "fqdht"
+      ],
+      "diet": "egg",
+      "staple": "side",
+      "taste": "mild",
+      "mins": 13,
+      "tags": [
+        "家常 · 汤羹",
+        "Chinese · Soup"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "tomato",
+          "qty": 250,
+          "unit": "g",
+          "optional": false,
+          "max": 250,
+          "role": "main"
+        },
+        {
+          "food": "egg",
+          "qty": 2,
+          "unit": "pc",
+          "optional": false,
+          "max": 2,
+          "role": "main"
+        },
+        {
+          "food": "oil",
+          "qty": 6,
+          "unit": "ml",
+          "optional": false,
+          "max": 6,
+          "role": "seasoning"
+        },
+        {
+          "food": "salt",
+          "qty": 1,
+          "unit": "g",
+          "optional": false,
+          "max": 3,
+          "role": "seasoning"
+        },
+        {
+          "food": "onion",
+          "qty": 5,
+          "unit": "g",
+          "optional": true,
+          "max": 5,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "番茄洗净切小丁，鸡蛋打匀。准备 600 毫升饮用水，葱切碎备用。",
+        "Wash and dice tomatoes, beat eggs and measure 600 ml water. Chop optional scallion."
+      ],
+      "steps": [
+        {
+          "id": "egg-soup-1",
+          "name": [
+            "炒番茄",
+            "Soften tomatoes"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 150,
+          "action": [
+            "锅中放油，加入番茄翻炒，轻轻压出汁。",
+            "Heat oil and stir-fry tomatoes, gently pressing to release juice."
+          ],
+          "cue": [
+            "汤底呈红色。",
+            "Juices are deep red."
+          ]
+        },
+        {
+          "id": "egg-soup-2",
+          "name": [
+            "煮汤底",
+            "Simmer"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 180,
+          "action": [
+            "加水，用大火煮开，再转中火开始计时。",
+            "Add water, bring to a boil, reduce to medium and start timing."
+          ],
+          "cue": [
+            "番茄软烂，汤有酸香。",
+            "Tomatoes soften into the broth."
+          ]
+        },
+        {
+          "id": "egg-soup-3",
+          "name": [
+            "淋蛋花",
+            "Pour egg ribbons"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 60,
+          "action": [
+            "一边慢慢搅汤，一边把蛋液细细淋入。重新煮开，盐少量多次加。",
+            "Stir slowly while drizzling in beaten eggs. Return to a boil and season gradually."
+          ],
+          "cue": [
+            "蛋花凝固无生蛋液，汤达 71°C 以上，关火撒葱。",
+            "Eggs set fully and soup reaches at least 71°C. Turn off heat and add optional scallion."
+          ]
+        }
+      ],
+      "source": "",
+      "safety": [
+        "eggSafety",
+        "temp"
+      ],
+      "video": null,
+      "seasoningPrep": [
+        "油用于炒番茄，盐在蛋花熟后分次加，葱花可选。",
+        "Use oil for tomatoes. Season gradually after eggs set. Scallion is optional."
+      ],
+      "image": 17,
+      "revision": 1
+    },
+    {
+      "id": "potstickers",
+      "name": [
+        "香煎水饺",
+        "Crispy potstickers"
+      ],
+      "aliases": [
+        "煎饺",
+        "锅贴",
+        "jianjiao",
+        "jj"
+      ],
+      "diet": "meat",
+      "staple": "noodle",
+      "taste": "savory",
+      "mins": 22,
+      "tags": [
+        "面食 · 煎饺",
+        "Dumplings · Pan-fried"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "dumpling",
+          "qty": 16,
+          "unit": "piece",
+          "optional": false,
+          "max": 16,
+          "role": "main"
+        },
+        {
+          "food": "oil",
+          "qty": 12,
+          "unit": "ml",
+          "optional": false,
+          "max": 12,
+          "role": "seasoning"
+        },
+        {
+          "food": "vinegar",
+          "qty": 15,
+          "unit": "ml",
+          "optional": true,
+          "max": 15,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "用带烹煮说明的猪肉水饺，先按包装煮熟再煎。准备不粘锅、漏勺和干净盘子。",
+        "Use pork dumplings with cooking instructions. Boil fully before frying. Prepare a nonstick skillet, slotted spoon and clean plate."
+      ],
+      "steps": [
+        {
+          "id": "potstickers-1",
+          "name": [
+            "先煮熟",
+            "Boil fully"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 0,
+          "action": [
+            "水开后放水饺，轻推防粘。按包装规定的火力和时长煮，不只凭浮起判断。",
+            "Lower dumplings into boiling water. Stir gently. Follow pack heat and timing. Floating alone is not a doneness test."
+          ],
+          "cue": [
+            "猪肉馅中心至少 71°C，包装要求更高时按包装。",
+            "Pork filling reaches at least 71°C or the higher package target."
+          ]
+        },
+        {
+          "id": "potstickers-2",
+          "name": [
+            "充分沥干",
+            "Drain"
+          ],
+          "heat": [
+            "关火",
+            "Off"
+          ],
+          "sec": 60,
+          "action": [
+            "关火，捞出饺子，摊开晾去表面水分，避免煎时溅油。",
+            "Turn off heat, drain and spread out dumplings to dry the surface and reduce splatter."
+          ],
+          "cue": [
+            "表面无明显水滴。",
+            "No visible droplets."
+          ]
+        },
+        {
+          "id": "potstickers-3",
+          "name": [
+            "煎出脆底",
+            "Crisp the bases"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 180,
+          "action": [
+            "平底锅放油，饺子平底朝下排开。煎至底部金黄，关火，配醋食用。",
+            "Oil the skillet. Arrange dumplings flat side down. Cook until golden. Turn off heat and serve with optional vinegar."
+          ],
+          "cue": [
+            "底部酥脆，轻推能脱锅。",
+            "Bases are crisp and release easily."
+          ]
+        }
+      ],
+      "source": "",
+      "safety": [
+        "temp"
+      ],
+      "video": null,
+      "seasoningPrep": [
+        "油用于煎脆饺底，醋单独装碟作蘸料。",
+        "Use oil to crisp the bases. Optional vinegar goes in a separate dipping dish."
+      ],
+      "image": 18,
+      "revision": 1
+    },
+    {
+      "id": "wonton-soup",
+      "name": [
+        "紫菜馄饨汤",
+        "Wonton soup"
+      ],
+      "aliases": [
+        "云吞汤",
+        "huntuntang",
+        "htt",
+        "混沌"
+      ],
+      "diet": "meat",
+      "staple": "noodle",
+      "taste": "mild",
+      "mins": 15,
+      "tags": [
+        "面食 · 汤馄饨",
+        "Wontons · Soup"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "wonton",
+          "qty": 20,
+          "unit": "piece",
+          "optional": false,
+          "max": 20,
+          "role": "main"
+        },
+        {
+          "food": "seaweed",
+          "qty": 4,
+          "unit": "g",
+          "optional": false,
+          "max": 4,
+          "role": "main"
+        },
+        {
+          "food": "soy",
+          "qty": 10,
+          "unit": "ml",
+          "optional": false,
+          "max": 15,
+          "role": "seasoning"
+        },
+        {
+          "food": "sesame",
+          "qty": 3,
+          "unit": "ml",
+          "optional": true,
+          "max": 3,
+          "role": "seasoning"
+        },
+        {
+          "food": "onion",
+          "qty": 6,
+          "unit": "g",
+          "optional": true,
+          "max": 6,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "选猪肉馄饨，核对包装煮制说明。紫菜撕碎分两碗，放生抽、可选葱花和香油。",
+        "Choose pork wontons and check package directions. Divide torn roasted seaweed, soy and optional scallion and sesame oil between two bowls."
+      ],
+      "steps": [
+        {
+          "id": "wonton-soup-1",
+          "name": [
+            "冲汤底",
+            "Prepare broth"
+          ],
+          "heat": [
+            "大火",
+            "High"
+          ],
+          "sec": 0,
+          "action": [
+            "煮开饮用水，先向每碗冲入约 250 毫升开水，用勺搅匀。",
+            "Boil drinking water. Pour about 250 ml into each bowl and stir."
+          ],
+          "cue": [
+            "紫菜展开，汤底均匀。",
+            "Seaweed opens in the hot broth."
+          ]
+        },
+        {
+          "id": "wonton-soup-2",
+          "name": [
+            "煮馄饨",
+            "Cook wontons"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 0,
+          "action": [
+            "另锅水煮沸，下馄饨轻推。按包装煮足规定时间，避免大滚冲破皮。",
+            "In a separate pot bring water to a boil, add wontons and stir gently. Cook for the full package time at the specified heat."
+          ],
+          "cue": [
+            "肉馅中心至少 71°C 或达到更高的包装要求。",
+            "Filling reaches 71°C or the higher package target."
+          ]
+        },
+        {
+          "id": "wonton-soup-3",
+          "name": [
+            "捞出入汤",
+            "Serve"
+          ],
+          "heat": [
+            "关火",
+            "Off"
+          ],
+          "sec": 0,
+          "action": [
+            "关火，用漏勺将馄饨分入两碗，汤太咸就补热水。",
+            "Turn off heat. Divide wontons between the bowls. Dilute with hot water if salty."
+          ],
+          "cue": [
+            "馄饨皮完整，趁热食用。",
+            "Wrappers stay intact. Serve hot."
+          ]
+        }
+      ],
+      "source": "",
+      "safety": [
+        "temp"
+      ],
+      "video": null,
+      "seasoningPrep": [
+        "生抽分入两个碗，可加香油和葱花。",
+        "Divide soy between two bowls. Sesame oil and scallion are optional."
+      ],
+      "image": 19,
+      "revision": 1
+    },
+    {
+      "id": "instant-ham",
+      "name": [
+        "榨菜火腿方便面",
+        "Ham & pickle instant noodles"
+      ],
+      "aliases": [
+        "火腿泡面",
+        "方便面",
+        "fangbianmian",
+        "fbm"
+      ],
+      "diet": "meat",
+      "staple": "noodle",
+      "taste": "savory",
+      "mins": 9,
+      "tags": [
+        "即食 · 面食",
+        "Quick meal · Noodles"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "instant",
+          "qty": 2,
+          "unit": "pack",
+          "optional": false,
+          "max": 2,
+          "role": "main"
+        },
+        {
+          "food": "ham",
+          "qty": 80,
+          "unit": "g",
+          "optional": false,
+          "max": 80,
+          "role": "main"
+        },
+        {
+          "food": "pickle",
+          "qty": 25,
+          "unit": "g",
+          "optional": false,
+          "max": 25,
+          "role": "main"
+        },
+        {
+          "food": "onion",
+          "qty": 5,
+          "unit": "g",
+          "optional": true,
+          "max": 5,
+          "role": "seasoning"
+        }
+      ],
+      "prep": [
+        "选可煮的方便面和开袋即食的火腿肠、榨菜。火腿肠切片，榨菜稍冲去多余盐分。",
+        "Use stovetop instant noodles, ready-to-eat ham sausage and pickled mustard. Slice sausage and briefly rinse the pickles."
+      ],
+      "steps": [
+        {
+          "id": "instant-ham-1",
+          "name": [
+            "烧水",
+            "Boil water"
+          ],
+          "heat": [
+            "大火",
+            "High"
+          ],
+          "sec": 0,
+          "action": [
+            "按两包面标注的水量烧开水，调味粉先留出一半。",
+            "Boil the water specified for two packs. Reserve half the seasoning powder."
+          ],
+          "cue": [
+            "水持续沸腾。",
+            "Water reaches a steady boil."
+          ]
+        },
+        {
+          "id": "instant-ham-2",
+          "name": [
+            "煮面加料",
+            "Cook noodles"
+          ],
+          "heat": [
+            "中火",
+            "Medium"
+          ],
+          "sec": 0,
+          "action": [
+            "按包装时间煮面，最后一分钟放入火腿片。用筷子轻拨散。",
+            "Cook noodles according to the packet. Add sausage slices in the final minute and loosen strands gently."
+          ],
+          "cue": [
+            "面条熟透有弹性，火腿片热透。",
+            "Noodles are tender and sausage is hot."
+          ]
+        },
+        {
+          "id": "instant-ham-3",
+          "name": [
+            "拌榨菜",
+            "Finish"
+          ],
+          "heat": [
+            "关火",
+            "Off"
+          ],
+          "sec": 0,
+          "action": [
+            "关火，放榨菜和可选葱花，尝过汤再决定是否补调料。",
+            "Turn off heat, add pickles and optional scallion. Taste broth before adding more seasoning."
+          ],
+          "cue": [
+            "榨菜本身有盐，不必用完整包调料。",
+            "Pickles add salt. You may not need all the seasoning."
+          ]
+        }
+      ],
+      "source": "",
+      "safety": [
+        "temp"
+      ],
+      "video": null,
+      "seasoningPrep": [
+        "按包装量取水，调料粉先用半包比例，榨菜和火腿本身有盐。",
+        "Measure water per pack. Start with half the seasoning because ham and pickles contain salt."
+      ],
+      "image": 20,
+      "revision": 1
+    },
+    {
+      "id": "bao-millet",
+      "name": [
+        "大包子配小米粥",
+        "Steamed buns & millet porridge"
+      ],
+      "aliases": [
+        "包子早餐",
+        "xiaomizhou",
+        "xmz",
+        "面食"
+      ],
+      "diet": "meat",
+      "staple": "side",
+      "taste": "mild",
+      "mins": 45,
+      "tags": [
+        "主食 · 早餐",
+        "Breakfast · Steamed buns"
+      ],
+      "baseServings": 2,
+      "ingredients": [
+        {
+          "food": "bao",
+          "qty": 2,
+          "unit": "bun",
+          "optional": false,
+          "max": 2,
+          "role": "main"
+        },
+        {
+          "food": "millet",
+          "qty": 80,
+          "unit": "g",
+          "optional": false,
+          "max": 80,
+          "role": "main"
+        }
+      ],
+      "prep": [
+        "选有复蒸说明的熟肉包。小米淘洗沥干，准备约 900 毫升水、汤锅和独立蒸锅。",
+        "Use fully cooked meat buns with reheating instructions. Rinse millet. Prepare about 900 ml water, a pot and a separate steamer."
+      ],
+      "steps": [
+        {
+          "id": "bao-millet-1",
+          "name": [
+            "小米下锅",
+            "Start porridge"
+          ],
+          "heat": [
+            "大火",
+            "High"
+          ],
+          "sec": 0,
+          "action": [
+            "汤锅水烧开，缓慢倒入小米，边倒边搅。",
+            "Bring water to a boil. Slowly stir in millet."
+          ],
+          "cue": [
+            "重新沸腾，米粒不粘锅底。",
+            "The pot returns to a boil with no sticking."
+          ]
+        },
+        {
+          "id": "bao-millet-2",
+          "name": [
+            "小火熬粥",
+            "Simmer millet"
+          ],
+          "heat": [
+            "小火",
+            "Low"
+          ],
+          "sec": 1500,
+          "action": [
+            "转小火，锅盖留缝，隔几分钟搅动，太稠就加热水。煮软后关火。",
+            "Simmer with the lid ajar, stirring every few minutes. Thin with hot water if needed. Turn off when tender."
+          ],
+          "cue": [
+            "米粒开花，粥有稠度。",
+            "Grains open and porridge thickens."
+          ]
+        },
+        {
+          "id": "bao-millet-3",
+          "name": [
+            "复蒸包子",
+            "Steam the buns"
+          ],
+          "heat": [
+            "大火",
+            "High"
+          ],
+          "sec": 0,
+          "action": [
+            "蒸锅加足水。按包装要求摆入包子复蒸，避免烧干。开盖时避开蒸汽。",
+            "Fill steamer below the rack. Reheat buns per pack directions without boiling dry. Open lid away from your face."
+          ],
+          "cue": [
+            "中心至少 74°C 或包装要求的更高温度。关火配粥。",
+            "Reach at least 74°C or the higher pack target. Turn off heat and serve with porridge."
+          ]
+        }
+      ],
+      "source": "",
+      "safety": [
+        "temp"
+      ],
+      "video": null,
+      "seasoningPrep": [
+        "小米粥原味熬煮，无需额外调料。",
+        "No extra seasoning is needed for plain millet porridge."
+      ],
+      "image": 21,
+      "revision": 1
+    }
+  ],
+  "groups": [
+    {
+      "name": [
+        "蔬菜",
+        "Vegetables"
+      ],
+      "ids": [
+        "tomato",
+        "bok",
+        "broccoli",
+        "sweet",
+        "bulb",
+        "potato",
+        "green",
+        "cucumber",
+        "mushroom",
+        "carrot",
+        "cabbage",
+        "spinach",
+        "lettuce",
+        "celery",
+        "aubergine",
+        "pumpkin",
+        "lotus",
+        "radish",
+        "bean",
+        "corn",
+        "chive"
+      ]
+    },
+    {
+      "name": [
+        "肉类",
+        "Meat"
+      ],
+      "ids": [
+        "pork",
+        "beef",
+        "lamb",
+        "chicken",
+        "thigh",
+        "duck",
+        "goose",
+        "ribs",
+        "belly",
+        "mince",
+        "wings"
+      ]
+    },
+    {
+      "name": [
+        "海鲜",
+        "Seafood"
+      ],
+      "ids": [
+        "shrimp",
+        "fish",
+        "squid",
+        "prawn",
+        "crab",
+        "scallop",
+        "clam",
+        "salmon",
+        "bass"
+      ]
+    },
+    {
+      "name": [
+        "主食",
+        "Staples"
+      ],
+      "ids": [
+        "rice",
+        "grain",
+        "noodle",
+        "flour",
+        "dumpling",
+        "wonton",
+        "bao",
+        "millet",
+        "mantou",
+        "pancake",
+        "pasta",
+        "bread",
+        "tangyuan",
+        "oats",
+        "vermicelli"
+      ]
+    },
+    {
+      "name": [
+        "即食",
+        "Convenience"
+      ],
+      "ids": [
+        "instant",
+        "ham",
+        "pickle",
+        "salty",
+        "lunch",
+        "seaweed",
+        "canned",
+        "kimchi"
+      ]
+    },
+    {
+      "name": [
+        "蛋奶豆制品",
+        "Eggs, dairy & soy"
+      ],
+      "ids": [
+        "egg",
+        "tofu",
+        "silken",
+        "milk",
+        "yogurt",
+        "cheese",
+        "beancurd"
+      ]
+    },
+    {
+      "name": [
+        "调料",
+        "Seasonings"
+      ],
+      "ids": [
+        "oil",
+        "salt",
+        "sugar",
+        "vinegar",
+        "soy",
+        "dark",
+        "onion",
+        "ginger",
+        "garlic",
+        "chili",
+        "pepper",
+        "anise",
+        "black",
+        "scallion",
+        "sesame",
+        "oyster",
+        "wine",
+        "starch",
+        "paste",
+        "beanpaste",
+        "pepperwhite",
+        "cumin",
+        "cinnamon",
+        "bay",
+        "ketchup",
+        "butter",
+        "cilantro"
+      ]
+    }
+  ],
+  "catalogVersion": 1
+}
